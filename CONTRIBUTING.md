@@ -38,8 +38,8 @@ setting up Elasticsearch. Make sure to test your change manually.
    # Go the package directory
    $ cd lib/elasticsearch
 
-   # Install Poetry with Python 3.10
-   $ uv virtualenv --python 3.10
+   # Install Poetry with Python 3.11
+   $ uv virtualenv --python 3.11
    $ source .venv/bin/activate
    $ uv pip install poetry
 
